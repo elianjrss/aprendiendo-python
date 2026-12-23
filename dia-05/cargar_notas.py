@@ -1,3 +1,8 @@
+# ejercicio 2 - dia 5
+# consigna: preguntar cuantas notas se cargan, guardarlas en una lista y
+# mostrar el promedio, la lista y la cantidad. si son 0, avisar
+# tiene que dar: con 8, 5 y 8: promedio 7.0. con 0: no cargaste notas
+
 notas = int(input("Cuantas notas vas a cargar? " ))
 lista = []
 

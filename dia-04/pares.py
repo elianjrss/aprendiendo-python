@@ -1,3 +1,8 @@
+# ejercicio 3 - dia 4
+# consigna: pedir un numero n y contar cuantos pares
+# y cuantos impares hay entre 1 y n
+# tiene que dar: con 7: pares 3, impares 4
+
 n = int(input("Escribi cantidad de numeros: "))
 
 pares = 0

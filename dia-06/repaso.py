@@ -1,3 +1,7 @@
+# repaso - dia 6
+# consigna: mostrar el numero mas grande de una lista, sin usar max
+# tiene que dar: 20
+
 temperaturas = [12,5,20,8]
 mayor = temperaturas[0]
 

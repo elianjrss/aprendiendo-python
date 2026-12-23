@@ -1,3 +1,8 @@
+# ejercicio 2 - dia 4
+# consigna: pedir numeros hasta que se ingrese 0 y mostrar
+# cuantos se cargaron, la suma y el promedio
+# tiene que dar: con 4, 6, 5 y 0: cantidad 3, suma 15, promedio 5.0
+
 cantidad = 0
 suma = 0
 
